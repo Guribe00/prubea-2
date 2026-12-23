@@ -141,6 +141,14 @@
       overflow: visible;
     }
 
+    .dino-name {
+      font-family: 'Fredoka', 'Comic Sans MS', cursive, sans-serif;
+      font-size: 28px;
+      font-weight: 700;
+      fill: #0b0b0b;
+      text-anchor: middle;
+    }
+
     .ground-fill {
       width: 100%;
       background-color: #00b85c;
@@ -244,7 +252,7 @@
           </g>
         </g>
 
-        <!-- DIPLODOCUS (Izquierda - Novia) -->
+        <!-- DIPLODOCUS (Izquierda - Naho) -->
         <g id="diplodocus" transform="translate(120, 105)">
           <g class="dino-bob">
             <!-- Pata trasera oscura -->
@@ -285,9 +293,10 @@
             <ellipse cx="82" cy="184" rx="4" ry="2.5" fill="#1a1a1a" />
             <ellipse cx="89" cy="183" rx="3.5" ry="2" fill="#1a1a1a" />
           </g>
+          <text x="65" y="218" class="dino-name">Naho</text>
         </g>
 
-        <!-- T-REX (Derecha - Tú) -->
+        <!-- T-REX (Derecha - Gus) -->
         <g id="trex" transform="translate(740, 82)">
           <g class="dino-bob-delay">
             <!-- Espinas en espalda y cabeza -->
@@ -330,6 +339,7 @@
             <ellipse cx="106" cy="212" rx="4" ry="2.5" fill="#5d6d2b" />
             <ellipse cx="114" cy="214" rx="4" ry="2.5" fill="#5d6d2b" />
           </g>
+          <text x="102" y="242" class="dino-name">Gus</text>
         </g>
       </svg>
 
@@ -340,7 +350,7 @@
   </div>
 
   <script>
-    // Fecha de inicio (hoy, 21 dic 2026) y fecha objetivo (16 ene 2027, 8:00 AM hora México UTC-6)
+    // Fecha de inicio (21 dic 2026) y fecha objetivo (16 ene 2027, 8:00 AM hora México UTC-6)
     const START_DATE = new Date('2026-12-21T20:00:00-06:00').getTime();
     const TARGET_DATE = new Date('2027-01-16T08:00:00-06:00').getTime();
 
@@ -392,7 +402,7 @@
       minutosEl.textContent = pad(minutos);
       segundosEl.textContent = pad(segundos);
 
-      // Progreso entre 0 (hoy) y 1 (16 de enero 8:00 AM)
+      // Progreso entre 0 (inicio) y 1 (16 de enero 8:00 AM)
       const totalDuracion = TARGET_DATE - START_DATE;
       const transcurrido = ahora - START_DATE;
       const progreso = Math.min(1, Math.max(0, transcurrido / totalDuracion));
@@ -454,5 +464,3 @@
   </script>
 </body>
 </html>
-
-
