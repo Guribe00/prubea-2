@@ -116,10 +116,10 @@
     }
 
     h1 {
-      font-size: clamp(1.55rem, 4.2vw, 2.7rem);
+      font-size: clamp(1.5rem, 4vw, 2.6rem);
       font-weight: 700;
       letter-spacing: 0.5px;
-      margin-bottom: clamp(4px, 1vh, 10px);
+      margin-bottom: clamp(4px, 1vh, 8px);
       line-height: 1.1;
     }
 
@@ -134,150 +134,49 @@
       display: flex;
       flex-direction: column;
       align-items: center;
-      min-width: clamp(48px, 11vw, 90px);
+      min-width: clamp(48px, 11vw, 88px);
     }
 
     .number {
-      font-size: clamp(1.65rem, 5vw, 3rem);
+      font-size: clamp(1.6rem, 4.8vw, 2.85rem);
       font-weight: 700;
       line-height: 1;
       font-variant-numeric: tabular-nums;
     }
 
     .label {
-      font-size: clamp(0.75rem, 2vw, 1.05rem);
+      font-size: clamp(0.74rem, 1.9vw, 1rem);
       font-weight: 600;
       margin-top: 2px;
     }
 
     .colon {
-      font-size: clamp(1.45rem, 4.4vw, 2.6rem);
+      font-size: clamp(1.4rem, 4.2vw, 2.5rem);
       font-weight: 700;
       line-height: 1;
     }
 
     .subinfo {
       margin-top: 4px;
-      font-size: clamp(0.72rem, 1.7vw, 0.92rem);
+      font-size: clamp(0.72rem, 1.6vw, 0.9rem);
       font-weight: 600;
       color: rgba(11, 11, 11, 0.65);
     }
 
     /* =====================================================
-       ZONA FESTIVA SIN CUADRADITOS:
-       Izquierda: Árbol libre con 3 cartas debajo (Gus | Postal Dorada | Naho)
-       Derecha: Relojes libres de Año Nuevo (Bolivia y México)
+       RELOJES DE AÑO NUEVO (DERECHA ARRIBA EN EL CIELO)
        ===================================================== */
-    .festive-zone {
+    .ny-bar {
       position: relative;
       z-index: 25;
       width: 100%;
-      max-width: 1080px;
-      padding: 2px 24px;
+      max-width: 1120px;
+      padding: 4px 24px 0;
       display: flex;
-      justify-content: space-between;
-      align-items: flex-end;
-      gap: 20px;
-    }
-
-    /* Árbol libre (sin caja) + 3 sobres debajo */
-    .tree-scene {
-      display: flex;
-      flex-direction: column;
+      justify-content: flex-end;
       align-items: center;
-      gap: 2px;
     }
 
-    .tree-svg {
-      width: clamp(92px, 11vw, 128px);
-      height: auto;
-      filter: drop-shadow(0 6px 10px rgba(0, 60, 40, 0.2));
-      margin-bottom: -8px;
-      position: relative;
-      z-index: 2;
-    }
-
-    .tree-star {
-      animation: brillarEstrella 1.8s ease-in-out infinite;
-      transform-box: fill-box;
-      transform-origin: center;
-    }
-
-    @keyframes brillarEstrella {
-      0%, 100% { transform: scale(1); filter: drop-shadow(0 0 2px #ffd166); }
-      50% { transform: scale(1.18); filter: drop-shadow(0 0 9px #ffb703); }
-    }
-
-    .envelopes-row {
-      display: flex;
-      align-items: flex-end;
-      justify-content: center;
-      gap: 10px;
-      position: relative;
-      z-index: 3;
-    }
-
-    .envelope-btn {
-      background: none;
-      border: none;
-      cursor: pointer;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      gap: 3px;
-      padding: 2px;
-      font-family: inherit;
-      transition: transform 0.18s ease, filter 0.18s ease;
-      -webkit-tap-highlight-color: transparent;
-    }
-
-    .envelope-btn:hover {
-      transform: translateY(-5px) scale(1.06);
-      filter: drop-shadow(0 6px 12px rgba(0, 0, 0, 0.2));
-    }
-
-    .envelope-btn.golden {
-      transform: translateY(-4px);
-      animation: flotarDorado 2.6s ease-in-out infinite;
-    }
-
-    .envelope-btn.golden:hover {
-      animation-play-state: paused;
-      transform: translateY(-8px) scale(1.08);
-      filter: drop-shadow(0 0 14px rgba(255, 209, 102, 0.95));
-    }
-
-    @keyframes flotarDorado {
-      0%, 100% { transform: translateY(-3px); }
-      50% { transform: translateY(-8px); }
-    }
-
-    .envelope-svg {
-      width: 62px;
-      height: 44px;
-      display: block;
-      filter: drop-shadow(0 4px 6px rgba(0, 0, 0, 0.18));
-    }
-
-    .envelope-btn.golden .envelope-svg {
-      width: 72px;
-      height: 52px;
-      filter: drop-shadow(0 4px 10px rgba(217, 119, 6, 0.45));
-    }
-
-    .env-label {
-      font-size: 0.76rem;
-      font-weight: 700;
-      color: #0b0b0b;
-      text-shadow: 0 1px 0 rgba(255, 255, 255, 0.85), 0 0 6px rgba(255, 255, 255, 0.7);
-      white-space: nowrap;
-    }
-
-    .envelope-btn.golden .env-label {
-      color: #8a4b00;
-    }
-
-    /* Relojes libres de Año Nuevo (sin caja oscura gigante) */
     .ny-scene {
       display: flex;
       flex-direction: column;
@@ -286,7 +185,7 @@
     }
 
     .ny-title-free {
-      font-size: 0.95rem;
+      font-size: 0.92rem;
       font-weight: 700;
       color: #0b0b0b;
       letter-spacing: 0.4px;
@@ -306,8 +205,8 @@
       flex-direction: column;
       align-items: center;
       justify-content: center;
-      width: 118px;
-      height: 118px;
+      width: 114px;
+      height: 114px;
       border-radius: 50%;
       background: radial-gradient(circle at 35% 30%, #ffffff 0%, #f1f5f9 100%);
       border: 4px solid #1e293b;
@@ -330,15 +229,8 @@
       z-index: -1;
     }
 
-    .clock-widget::before {
-      left: 10px;
-      transform: rotate(-30deg);
-    }
-
-    .clock-widget::after {
-      right: 10px;
-      transform: rotate(30deg);
-    }
+    .clock-widget::before { left: 10px; transform: rotate(-30deg); }
+    .clock-widget::after { right: 10px; transform: rotate(30deg); }
 
     .clock-widget.celebrating {
       background: radial-gradient(circle at 35% 30%, #fffbeb 0%, #fef08a 100%);
@@ -373,7 +265,7 @@
     }
 
     .ny-time {
-      font-size: 1.04rem;
+      font-size: 1rem;
       font-weight: 700;
       font-variant-numeric: tabular-nums;
       color: #0f172a;
@@ -382,7 +274,7 @@
 
     .clock-widget.celebrating .ny-time {
       color: #b45309;
-      font-size: 0.88rem;
+      font-size: 0.86rem;
       line-height: 1.1;
       text-align: center;
     }
@@ -393,7 +285,7 @@
       border-radius: 999px;
       padding: 6px 14px;
       font-family: inherit;
-      font-size: 0.78rem;
+      font-size: 0.76rem;
       font-weight: 700;
       transition: transform 0.16s ease, opacity 0.2s ease;
     }
@@ -422,7 +314,7 @@
     }
 
     /* =====================================================
-       ESCENA DE DINOSAURIOS + COLINA COMPLETA DE LADO A LADO
+       ESCENA PRINCIPAL: COLINA + ÁRBOL EN EL SUELO + DINOS
        ===================================================== */
     .scene-wrapper {
       position: relative;
@@ -432,7 +324,6 @@
       flex-direction: column;
       justify-content: flex-end;
       z-index: 5;
-      margin-top: 2px;
     }
 
     .scene-stage {
@@ -443,27 +334,128 @@
       align-items: flex-end;
     }
 
-    /* Colina verde de ancho completo 100% sin cortes en pantallas grandes */
+    /* Colina verde de ancho completo 100% sin cortes */
     .hill-bg {
       position: absolute;
       left: 0;
       right: 0;
       bottom: 0;
       width: 100%;
-      height: 44%;
-      min-height: 110px;
+      height: 45%;
+      min-height: 120px;
       display: block;
       z-index: 1;
       pointer-events: none;
     }
 
-    .scene-svg {
+    /* Árbol de Navidad plantado en el suelo (izquierda) y más grandecito */
+    .tree-on-ground {
+      position: absolute;
+      left: clamp(14px, 4vw, 72px);
+      bottom: clamp(10px, 2.5vh, 26px);
+      z-index: 12;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    .tree-svg {
+      width: clamp(150px, 16vw, 215px);
+      height: auto;
+      filter: drop-shadow(0 8px 12px rgba(0, 50, 25, 0.25));
+      margin-bottom: -14px;
       position: relative;
       z-index: 2;
+    }
+
+    .tree-star {
+      animation: brillarEstrella 1.8s ease-in-out infinite;
+      transform-box: fill-box;
+      transform-origin: center;
+    }
+
+    @keyframes brillarEstrella {
+      0%, 100% { transform: scale(1); filter: drop-shadow(0 0 2px #ffd166); }
+      50% { transform: scale(1.18); filter: drop-shadow(0 0 10px #ffb703); }
+    }
+
+    .envelopes-row {
+      display: flex;
+      align-items: flex-end;
+      justify-content: center;
+      gap: 8px;
+      position: relative;
+      z-index: 3;
+    }
+
+    .envelope-btn {
+      background: none;
+      border: none;
+      cursor: pointer;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 2px;
+      padding: 2px;
+      font-family: inherit;
+      transition: transform 0.18s ease, filter 0.18s ease;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    .envelope-btn:hover {
+      transform: translateY(-5px) scale(1.07);
+      filter: drop-shadow(0 6px 12px rgba(0, 0, 0, 0.25));
+    }
+
+    .envelope-btn.golden {
+      transform: translateY(-4px);
+      animation: flotarDorado 2.6s ease-in-out infinite;
+    }
+
+    .envelope-btn.golden:hover {
+      animation-play-state: paused;
+      transform: translateY(-8px) scale(1.09);
+      filter: drop-shadow(0 0 14px rgba(255, 209, 102, 0.95));
+    }
+
+    @keyframes flotarDorado {
+      0%, 100% { transform: translateY(-3px); }
+      50% { transform: translateY(-8px); }
+    }
+
+    .envelope-svg {
+      width: 58px;
+      height: 41px;
+      display: block;
+      filter: drop-shadow(0 4px 6px rgba(0, 0, 0, 0.22));
+    }
+
+    .envelope-btn.golden .envelope-svg {
+      width: 68px;
+      height: 49px;
+      filter: drop-shadow(0 4px 10px rgba(217, 119, 6, 0.5));
+    }
+
+    .env-label {
+      font-size: 0.74rem;
+      font-weight: 700;
+      color: #ffffff;
+      text-shadow: 0 1.5px 3px rgba(0, 70, 35, 0.95), 0 0 4px rgba(0, 70, 35, 0.9);
+      white-space: nowrap;
+    }
+
+    .envelope-btn.golden .env-label {
+      color: #fff3b0;
+    }
+
+    /* SVG de los dinosaurios */
+    .scene-svg {
+      position: relative;
+      z-index: 5;
       width: 100%;
-      max-width: 1100px;
+      max-width: 1060px;
       height: auto;
-      max-height: 46dvh;
+      max-height: 47dvh;
       display: block;
       margin: 0 auto;
       overflow: visible;
@@ -501,14 +493,14 @@
       width: 100%;
       background-color: #00b85c;
       text-align: center;
-      padding: clamp(2px, 0.8vh, 8px) 16px clamp(10px, 2vh, 18px);
+      padding: 4px 16px clamp(12px, 2.2vh, 22px);
       margin-top: -2px;
       position: relative;
       z-index: 6;
     }
 
     .love-text {
-      font-size: clamp(1.4rem, 4.2vw, 2.6rem);
+      font-size: clamp(1.4rem, 4vw, 2.5rem);
       font-weight: 700;
       letter-spacing: 1px;
       color: #0b0b0b;
@@ -982,21 +974,50 @@
       100% { opacity: 0; transform: translate(-50%, -110px) scale(1.5); }
     }
 
-    /* Adaptación a celular */
-    @media (max-width: 760px) {
-      .festive-zone {
+    /* Adaptación a celular y pantallas angostas */
+    @media (max-width: 900px) {
+      .ny-bar {
+        justify-content: center;
+        padding: 8px 12px 4px;
+      }
+
+      .scene-stage {
         flex-direction: column;
         align-items: center;
-        gap: 12px;
-        padding: 4px 12px;
+      }
+
+      .tree-on-ground {
+        position: relative;
+        left: auto;
+        bottom: auto;
+        margin: 4px 0 -10px;
+        z-index: 12;
+      }
+
+      .tree-svg {
+        width: 145px;
+      }
+
+      .env-label {
+        color: #0b0b0b;
+        text-shadow: 0 1px 0 rgba(255, 255, 255, 0.85);
+      }
+
+      .envelope-btn.golden .env-label {
+        color: #8a4b00;
+      }
+
+      .hill-bg {
+        height: 28%;
+        min-height: 95px;
       }
 
       .clock-widget {
-        width: 106px;
-        height: 106px;
+        width: 104px;
+        height: 104px;
       }
 
-      .ny-time { font-size: 0.94rem; }
+      .ny-time { font-size: 0.92rem; }
       .grapes-grid { grid-template-columns: 1fr; }
 
       .postcard-frame {
@@ -1058,82 +1079,8 @@
       <div class="subinfo" id="progreso-texto">16 de enero · 8:00 AM (hora México)</div>
     </div>
 
-    <!-- Zona festiva libre (sin cajitas): Árbol + 3 cartas | Relojes Año Nuevo -->
-    <div class="festive-zone">
-      <!-- Izquierda: Árbol libre con las 2 cartas y la postal dorada en medio -->
-      <div class="tree-scene">
-        <svg class="tree-svg" viewBox="0 0 120 135" xmlns="http://www.w3.org/2000/svg" aria-label="Árbol de Navidad">
-          <!-- Tronco -->
-          <rect x="51" y="106" width="18" height="22" rx="4" fill="#7c4a27" />
-          <!-- Capas del árbol -->
-          <polygon points="60,20 14,110 106,110" fill="#146c3e" />
-          <polygon points="60,20 23,82 97,82" fill="#1b8a50" />
-          <polygon points="60,20 33,55 87,55" fill="#25a862" />
-          <!-- Guirnaldas -->
-          <path d="M 36 58 Q 60 70 84 58" fill="none" stroke="#ffd166" stroke-width="3" stroke-linecap="round" />
-          <path d="M 26 85 Q 60 100 94 85" fill="none" stroke="#ffd166" stroke-width="3" stroke-linecap="round" />
-          <!-- Esferas -->
-          <circle cx="49" cy="46" r="4.8" fill="#e63946" />
-          <circle cx="71" cy="52" r="4.8" fill="#ffd166" />
-          <circle cx="42" cy="73" r="5" fill="#4cc9f0" />
-          <circle cx="64" cy="76" r="5" fill="#e63946" />
-          <circle cx="80" cy="95" r="5" fill="#ffd166" />
-          <circle cx="35" cy="97" r="5" fill="#ff758f" />
-          <circle cx="58" cy="99" r="4.8" fill="#4cc9f0" />
-          <!-- Estrella -->
-          <polygon class="tree-star" points="60,4 64.2,14.5 75.5,14.5 66.5,21 69.8,31.5 60,25 50.2,31.5 53.5,21 44.5,14.5 55.8,14.5" fill="#ffd166" stroke="#f59e0b" stroke-width="1.2" />
-        </svg>
-
-        <!-- Debajo del árbol: Carta Gus | Postal Dorada | Carta Naho -->
-        <div class="envelopes-row">
-          <!-- Carta de Gus -->
-          <button class="envelope-btn" id="btn-carta-gus" aria-label="Abrir carta de Gus">
-            <svg class="envelope-svg" viewBox="0 0 80 56" xmlns="http://www.w3.org/2000/svg">
-              <rect x="2" y="2" width="76" height="52" rx="7" fill="#fffdf7" stroke="#c1121f" stroke-width="3" />
-              <polyline points="4,5 40,32 76,5" fill="none" stroke="#c1121f" stroke-width="2.8" stroke-linejoin="round" />
-              <line x1="4" y1="51" x2="29" y2="29" stroke="#e5b8bc" stroke-width="2" />
-              <line x1="76" y1="51" x2="51" y2="29" stroke="#e5b8bc" stroke-width="2" />
-              <path d="M 40 38 C 38.6 36.8 32 32.5 32 28.5 C 32 26.2 33.8 24.5 36 24.5 C 37.8 24.5 39.2 25.5 40 26.8 C 40.8 25.5 42.2 24.5 44 24.5 C 46.2 24.5 48 26.2 48 28.5 C 48 32.5 41.4 36.8 40 38 Z" fill="#c1121f" />
-            </svg>
-            <span class="env-label">Carta Gus</span>
-          </button>
-
-          <!-- Postal Dorada de Navidad en medio -->
-          <button class="envelope-btn golden" id="btn-postal-navidad" aria-label="Abrir postal dorada de Navidad">
-            <svg class="envelope-svg" viewBox="0 0 88 62" xmlns="http://www.w3.org/2000/svg">
-              <defs>
-                <linearGradient id="goldEnv" x1="0%" y1="0%" x2="100%" y2="100%">
-                  <stop offset="0%" stop-color="#fff3b0" />
-                  <stop offset="50%" stop-color="#ffd166" />
-                  <stop offset="100%" stop-color="#f59e0b" />
-                </linearGradient>
-              </defs>
-              <rect x="2" y="2" width="84" height="58" rx="8" fill="url(#goldEnv)" stroke="#b45309" stroke-width="3" />
-              <polyline points="5,6 44,36 83,6" fill="none" stroke="#b45309" stroke-width="2.8" stroke-linejoin="round" />
-              <line x1="5" y1="56" x2="32" y2="32" stroke="#d97706" stroke-width="1.8" opacity="0.7" />
-              <line x1="83" y1="56" x2="56" y2="32" stroke="#d97706" stroke-width="1.8" opacity="0.7" />
-              <!-- Sello estrella dorada/roja -->
-              <circle cx="44" cy="34" r="10" fill="#c1121f" stroke="#fffbeb" stroke-width="2" />
-              <polygon points="44,27 46,31.5 51,31.5 47,34.5 48.5,39 44,36.2 39.5,39 41,34.5 37,31.5 42,31.5" fill="#ffd166" />
-            </svg>
-            <span class="env-label">✨ Postal ✨</span>
-          </button>
-
-          <!-- Carta de Naho -->
-          <button class="envelope-btn" id="btn-carta-naho" aria-label="Abrir carta de Naho">
-            <svg class="envelope-svg" viewBox="0 0 80 56" xmlns="http://www.w3.org/2000/svg">
-              <rect x="2" y="2" width="76" height="52" rx="7" fill="#fffdf7" stroke="#1b7f4c" stroke-width="3" />
-              <polyline points="4,5 40,32 76,5" fill="none" stroke="#1b7f4c" stroke-width="2.8" stroke-linejoin="round" />
-              <line x1="4" y1="51" x2="29" y2="29" stroke="#b7e4c7" stroke-width="2" />
-              <line x1="76" y1="51" x2="51" y2="29" stroke="#b7e4c7" stroke-width="2" />
-              <path d="M 40 38 C 38.6 36.8 32 32.5 32 28.5 C 32 26.2 33.8 24.5 36 24.5 C 37.8 24.5 39.2 25.5 40 26.8 C 40.8 25.5 42.2 24.5 44 24.5 C 46.2 24.5 48 26.2 48 28.5 C 48 32.5 41.4 36.8 40 38 Z" fill="#1b7f4c" />
-            </svg>
-            <span class="env-label">Carta Naho</span>
-          </button>
-        </div>
-      </div>
-
-      <!-- Derecha: Relojes de Año Nuevo (estilo reloj despertador libre, sin caja oscura) -->
+    <!-- Relojes de Año Nuevo (derecha arriba) -->
+    <div class="ny-bar">
       <div class="ny-scene">
         <div class="ny-title-free">🎆 Año Nuevo 2027 🎆</div>
         <div class="ny-clocks-free">
@@ -1169,16 +1116,87 @@
       </div>
     </div>
 
-    <!-- Escena de dinosaurios + colina verde de ancho completo -->
+    <!-- Escena principal: Colina + Árbol plantado en el suelo + Dinosaurios -->
     <div class="scene-wrapper">
       <div class="scene-stage">
-        <!-- Colina de césped 100% de lado a lado en cualquier pantalla -->
+        <!-- Colina de césped 100% de lado a lado -->
         <svg class="hill-bg" viewBox="0 0 1440 160" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
           <path d="M 0 160 L 0 70 Q 720 -25 1440 70 L 1440 160 Z" fill="#00b85c" />
         </svg>
 
+        <!-- Árbol de Navidad plantado en el suelo con las 3 cartas debajo -->
+        <div class="tree-on-ground">
+          <svg class="tree-svg" viewBox="0 0 140 155" xmlns="http://www.w3.org/2000/svg" aria-label="Árbol de Navidad">
+            <!-- Sombra en el césped -->
+            <ellipse cx="70" cy="144" rx="46" ry="8" fill="rgba(0, 80, 40, 0.28)" />
+            <!-- Tronco -->
+            <rect x="59" y="118" width="22" height="26" rx="4" fill="#7c4a27" />
+            <!-- Capas del árbol -->
+            <polygon points="70,22 14,124 126,124" fill="#146c3e" />
+            <polygon points="70,22 25,92 115,92" fill="#1b8a50" />
+            <polygon points="70,22 37,62 103,62" fill="#25a862" />
+            <!-- Guirnaldas -->
+            <path d="M 41 65 Q 70 78 99 65" fill="none" stroke="#ffd166" stroke-width="3.5" stroke-linecap="round" />
+            <path d="M 29 96 Q 70 112 111 96" fill="none" stroke="#ffd166" stroke-width="3.5" stroke-linecap="round" />
+            <!-- Esferas -->
+            <circle cx="57" cy="52" r="5.5" fill="#e63946" />
+            <circle cx="83" cy="59" r="5.5" fill="#ffd166" />
+            <circle cx="48" cy="83" r="6" fill="#4cc9f0" />
+            <circle cx="75" cy="86" r="6" fill="#e63946" />
+            <circle cx="94" cy="108" r="6" fill="#ffd166" />
+            <circle cx="40" cy="110" r="6" fill="#ff758f" />
+            <circle cx="67" cy="113" r="5.5" fill="#4cc9f0" />
+            <!-- Estrella -->
+            <polygon class="tree-star" points="70,4 75,16 88,16 77.5,23.5 81.5,35.5 70,28 58.5,35.5 62.5,23.5 52,16 65,16" fill="#ffd166" stroke="#f59e0b" stroke-width="1.3" />
+          </svg>
+
+          <!-- Sobres al pie del árbol -->
+          <div class="envelopes-row">
+            <button class="envelope-btn" id="btn-carta-gus" aria-label="Abrir carta de Gus">
+              <svg class="envelope-svg" viewBox="0 0 80 56" xmlns="http://www.w3.org/2000/svg">
+                <rect x="2" y="2" width="76" height="52" rx="7" fill="#fffdf7" stroke="#c1121f" stroke-width="3" />
+                <polyline points="4,5 40,32 76,5" fill="none" stroke="#c1121f" stroke-width="2.8" stroke-linejoin="round" />
+                <line x1="4" y1="51" x2="29" y2="29" stroke="#e5b8bc" stroke-width="2" />
+                <line x1="76" y1="51" x2="51" y2="29" stroke="#e5b8bc" stroke-width="2" />
+                <path d="M 40 38 C 38.6 36.8 32 32.5 32 28.5 C 32 26.2 33.8 24.5 36 24.5 C 37.8 24.5 39.2 25.5 40 26.8 C 40.8 25.5 42.2 24.5 44 24.5 C 46.2 24.5 48 26.2 48 28.5 C 48 32.5 41.4 36.8 40 38 Z" fill="#c1121f" />
+              </svg>
+              <span class="env-label">Carta Gus</span>
+            </button>
+
+            <button class="envelope-btn golden" id="btn-postal-navidad" aria-label="Abrir postal dorada de Navidad">
+              <svg class="envelope-svg" viewBox="0 0 88 62" xmlns="http://www.w3.org/2000/svg">
+                <defs>
+                  <linearGradient id="goldEnv" x1="0%" y1="0%" x2="100%" y2="100%">
+                    <stop offset="0%" stop-color="#fff3b0" />
+                    <stop offset="50%" stop-color="#ffd166" />
+                    <stop offset="100%" stop-color="#f59e0b" />
+                  </linearGradient>
+                </defs>
+                <rect x="2" y="2" width="84" height="58" rx="8" fill="url(#goldEnv)" stroke="#b45309" stroke-width="3" />
+                <polyline points="5,6 44,36 83,6" fill="none" stroke="#b45309" stroke-width="2.8" stroke-linejoin="round" />
+                <line x1="5" y1="56" x2="32" y2="32" stroke="#d97706" stroke-width="1.8" opacity="0.7" />
+                <line x1="83" y1="56" x2="56" y2="32" stroke="#d97706" stroke-width="1.8" opacity="0.7" />
+                <circle cx="44" cy="34" r="10" fill="#c1121f" stroke="#fffbeb" stroke-width="2" />
+                <polygon points="44,27 46,31.5 51,31.5 47,34.5 48.5,39 44,36.2 39.5,39 41,34.5 37,31.5 42,31.5" fill="#ffd166" />
+              </svg>
+              <span class="env-label">✨ Postal ✨</span>
+            </button>
+
+            <button class="envelope-btn" id="btn-carta-naho" aria-label="Abrir carta de Naho">
+              <svg class="envelope-svg" viewBox="0 0 80 56" xmlns="http://www.w3.org/2000/svg">
+                <rect x="2" y="2" width="76" height="52" rx="7" fill="#fffdf7" stroke="#1b7f4c" stroke-width="3" />
+                <polyline points="4,5 40,32 76,5" fill="none" stroke="#1b7f4c" stroke-width="2.8" stroke-linejoin="round" />
+                <line x1="4" y1="51" x2="29" y2="29" stroke="#b7e4c7" stroke-width="2" />
+                <line x1="76" y1="51" x2="51" y2="29" stroke="#b7e4c7" stroke-width="2" />
+                <path d="M 40 38 C 38.6 36.8 32 32.5 32 28.5 C 32 26.2 33.8 24.5 36 24.5 C 37.8 24.5 39.2 25.5 40 26.8 C 40.8 25.5 42.2 24.5 44 24.5 C 46.2 24.5 48 26.2 48 28.5 C 48 32.5 41.4 36.8 40 38 Z" fill="#1b7f4c" />
+              </svg>
+              <span class="env-label">Carta Naho</span>
+            </button>
+          </div>
+        </div>
+
         <!-- Dinosaurios, corazón, línea punteada y platos de 12 uvas -->
-        <svg class="scene-svg" viewBox="0 0 1000 380" preserveAspectRatio="xMidYMax meet" xmlns="http://www.w3.org/2000/svg">
+        <svg class="scene-svg" viewBox="0 0 1000 375" preserveAspectRatio="xMidYMax meet" xmlns="http://www.w3.org/2000/svg">
           <path id="arc-path" d="M 245 215 Q 500 135 755 215" fill="none" stroke="#111111" stroke-width="4" stroke-dasharray="10 8" stroke-linecap="round" />
 
           <g id="heart-pos" transform="translate(500, 175)">
